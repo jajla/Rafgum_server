@@ -18,7 +18,7 @@ return [
     'active_url' => 'The :attribute field must be a valid URL.',
     'after' => 'The :attribute field must be a date after :date.',
     'after_or_equal' => 'The :attribute field must be a date after or equal to :date.',
-    'alpha' => ':Attribute musi zwwierac jedynie lieterty.',
+    'alpha' => ':Attribute musi zawierac jedynie litery.',
     'alpha_dash' => 'The :attribute field must only contain letters, numbers, dashes, and underscores.',
     'alpha_num' => 'The :attribute field must only contain letters and numbers.',
     'any_of' => 'The :attribute field is invalid.',
