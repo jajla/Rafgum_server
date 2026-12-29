@@ -116,17 +116,17 @@
 
 <body class="bg-gray-100 min-h-screen">
 
-    <!-- NAV -->
+    <!-- NAV 
     <nav class="bg-white shadow-md sticky top-0 z-50">
 
         <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
 
-            <!-- LOGO -->
+          
             <a href="/" class="text-xl font-bold text-indigo-700">
                 AutoWulkanizacja Janek
             </a>
 
-            <!-- HAMBURGER -->
+         
             <button id="menuButton"
                     class="text-gray-700 text-3xl focus:outline-none"
                     aria-label="Otwórz menu"
@@ -136,7 +136,7 @@
 
         </div>
 
-        <!-- MENU ROZWIJANE -->
+         MENU ROZWIJANE 
         <div id="mobileMenu"
              class="hidden border-t bg-white">
 
@@ -174,7 +174,7 @@
 
         </div>
 
-    </nav>
+    </nav>-->
 
 
     <!-- MAIN -->
@@ -193,7 +193,7 @@
                 Szybko, tanio i solidnie.
             </p>
 
-            <a href="tel:123456789"
+            <a href="/dashboard/login"
                class="inline-block mt-6 bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700">
                 Umów się na wizytę
             </a>
